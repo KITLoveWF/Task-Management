@@ -1,8 +1,17 @@
 @import "tailwindcss";
+@plugin "flyonui"{
+  themes: all;
+};
+@plugin "@iconify/tailwind4";
+
+@import "flyonui/variants.css";
+@source "./node_modules/flyonui/flyonui.js"; 
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* --background: #ffffff;
+  --foreground: #171717; */
+  /* --background:
+  --foreground: */
 }
 
 @theme inline {
